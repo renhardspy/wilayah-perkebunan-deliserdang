@@ -36,9 +36,9 @@
         <script src="js/labelgun.min.js"></script>
         <script src="js/labels.js"></script>
         <script src="js/leaflet.photon.js"></script>
-        <script src="data/WilayahPerkebunan_1.js"></script>
-        <script src="data/Pemukiman_2.js"></script>
-        <script src="data/BatasKecamatan_3.js"></script>
+        <script src="data/WilayahPerkebunan_0.js"></script>
+        <script src="data/Pemukiman_1.js"></script>
+        <script src="data/BatasKecamatan_2.js"></script>
         <script>
         var map = L.map('map', {
             zoomControl:false, maxZoom:28, minZoom:1
@@ -152,19 +152,7 @@
                 map.fitBounds(bounds_group.getBounds());
             }
         }
-        map.createPane('pane_ESRIStandard_0');
-        map.getPane('pane_ESRIStandard_0').style.zIndex = 400;
-        var layer_ESRIStandard_0 = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
-            pane: 'pane_ESRIStandard_0',
-            opacity: 1.0,
-            attribution: '',
-            minZoom: 1,
-            maxZoom: 28,
-            minNativeZoom: 0,
-            maxNativeZoom: 20
-        });
-        layer_ESRIStandard_0;
-        function pop_WilayahPerkebunan_1(feature, layer) {
+        function pop_WilayahPerkebunan_0(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <th scope="row">NAMOBJ</th>\
@@ -178,9 +166,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_WilayahPerkebunan_1_0() {
+        function style_WilayahPerkebunan_0_0() {
             return {
-                pane: 'pane_WilayahPerkebunan_1',
+                pane: 'pane_WilayahPerkebunan_0',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -193,21 +181,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_WilayahPerkebunan_1');
-        map.getPane('pane_WilayahPerkebunan_1').style.zIndex = 401;
-        map.getPane('pane_WilayahPerkebunan_1').style['mix-blend-mode'] = 'normal';
-        var layer_WilayahPerkebunan_1 = new L.geoJson(json_WilayahPerkebunan_1, {
+        map.createPane('pane_WilayahPerkebunan_0');
+        map.getPane('pane_WilayahPerkebunan_0').style.zIndex = 400;
+        map.getPane('pane_WilayahPerkebunan_0').style['mix-blend-mode'] = 'normal';
+        var layer_WilayahPerkebunan_0 = new L.geoJson(json_WilayahPerkebunan_0, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_WilayahPerkebunan_1',
-            layerName: 'layer_WilayahPerkebunan_1',
-            pane: 'pane_WilayahPerkebunan_1',
-            onEachFeature: pop_WilayahPerkebunan_1,
-            style: style_WilayahPerkebunan_1_0,
+            dataVar: 'json_WilayahPerkebunan_0',
+            layerName: 'layer_WilayahPerkebunan_0',
+            pane: 'pane_WilayahPerkebunan_0',
+            onEachFeature: pop_WilayahPerkebunan_0,
+            style: style_WilayahPerkebunan_0_0,
         });
-        bounds_group.addLayer(layer_WilayahPerkebunan_1);
-        map.addLayer(layer_WilayahPerkebunan_1);
-        function pop_Pemukiman_2(feature, layer) {
+        bounds_group.addLayer(layer_WilayahPerkebunan_0);
+        map.addLayer(layer_WilayahPerkebunan_0);
+        function pop_Pemukiman_1(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <th scope="row">NAMOBJ</th>\
@@ -221,9 +209,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_Pemukiman_2_0() {
+        function style_Pemukiman_1_0() {
             return {
-                pane: 'pane_Pemukiman_2',
+                pane: 'pane_Pemukiman_1',
                 opacity: 1,
                 color: 'rgba(35,35,35,1.0)',
                 dashArray: '',
@@ -236,21 +224,21 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_Pemukiman_2');
-        map.getPane('pane_Pemukiman_2').style.zIndex = 402;
-        map.getPane('pane_Pemukiman_2').style['mix-blend-mode'] = 'normal';
-        var layer_Pemukiman_2 = new L.geoJson(json_Pemukiman_2, {
+        map.createPane('pane_Pemukiman_1');
+        map.getPane('pane_Pemukiman_1').style.zIndex = 401;
+        map.getPane('pane_Pemukiman_1').style['mix-blend-mode'] = 'normal';
+        var layer_Pemukiman_1 = new L.geoJson(json_Pemukiman_1, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_Pemukiman_2',
-            layerName: 'layer_Pemukiman_2',
-            pane: 'pane_Pemukiman_2',
-            onEachFeature: pop_Pemukiman_2,
-            style: style_Pemukiman_2_0,
+            dataVar: 'json_Pemukiman_1',
+            layerName: 'layer_Pemukiman_1',
+            pane: 'pane_Pemukiman_1',
+            onEachFeature: pop_Pemukiman_1,
+            style: style_Pemukiman_1_0,
         });
-        bounds_group.addLayer(layer_Pemukiman_2);
-        map.addLayer(layer_Pemukiman_2);
-        function pop_BatasKecamatan_3(feature, layer) {
+        bounds_group.addLayer(layer_Pemukiman_1);
+        map.addLayer(layer_Pemukiman_1);
+        function pop_BatasKecamatan_2(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
                         <th scope="row">Kecamatan</th>\
@@ -264,9 +252,9 @@
 			layer.bindPopup(content, { maxHeight: 400 });
         }
 
-        function style_BatasKecamatan_3_0() {
+        function style_BatasKecamatan_2_0() {
             return {
-                pane: 'pane_BatasKecamatan_3',
+                pane: 'pane_BatasKecamatan_2',
                 opacity: 1,
                 color: 'rgba(53,121,177,1.0)',
                 dashArray: '',
@@ -277,25 +265,24 @@
                 interactive: true,
             }
         }
-        map.createPane('pane_BatasKecamatan_3');
-        map.getPane('pane_BatasKecamatan_3').style.zIndex = 403;
-        map.getPane('pane_BatasKecamatan_3').style['mix-blend-mode'] = 'normal';
-        var layer_BatasKecamatan_3 = new L.geoJson(json_BatasKecamatan_3, {
+        map.createPane('pane_BatasKecamatan_2');
+        map.getPane('pane_BatasKecamatan_2').style.zIndex = 402;
+        map.getPane('pane_BatasKecamatan_2').style['mix-blend-mode'] = 'normal';
+        var layer_BatasKecamatan_2 = new L.geoJson(json_BatasKecamatan_2, {
             attribution: '',
             interactive: true,
-            dataVar: 'json_BatasKecamatan_3',
-            layerName: 'layer_BatasKecamatan_3',
-            pane: 'pane_BatasKecamatan_3',
-            onEachFeature: pop_BatasKecamatan_3,
-            style: style_BatasKecamatan_3_0,
+            dataVar: 'json_BatasKecamatan_2',
+            layerName: 'layer_BatasKecamatan_2',
+            pane: 'pane_BatasKecamatan_2',
+            onEachFeature: pop_BatasKecamatan_2,
+            style: style_BatasKecamatan_2_0,
         });
-        bounds_group.addLayer(layer_BatasKecamatan_3);
-        map.addLayer(layer_BatasKecamatan_3);
+        bounds_group.addLayer(layer_BatasKecamatan_2);
+        map.addLayer(layer_BatasKecamatan_2);
         var overlaysTree = [
-            {label: '<img src="legend/BatasKecamatan_3.png" /> Batas Kecamatan', layer: layer_BatasKecamatan_3},
-            {label: '<img src="legend/Pemukiman_2.png" /> Pemukiman', layer: layer_Pemukiman_2},
-            {label: '<img src="legend/WilayahPerkebunan_1.png" /> Wilayah Perkebunan', layer: layer_WilayahPerkebunan_1},
-            {label: "ESRI Standard", layer: layer_ESRIStandard_0},]
+            {label: '<img src="legend/BatasKecamatan_2.png" /> Batas Kecamatan', layer: layer_BatasKecamatan_2},
+            {label: '<img src="legend/Pemukiman_1.png" /> Pemukiman', layer: layer_Pemukiman_1},
+            {label: '<img src="legend/WilayahPerkebunan_0.png" /> Wilayah Perkebunan', layer: layer_WilayahPerkebunan_0},]
         var lay = L.control.layers.tree(null, overlaysTree,{
             //namedToggle: true,
             //selectorBack: false,
@@ -358,12 +345,12 @@
         });       
         setBounds();
         var i = 0;
-        layer_WilayahPerkebunan_1.eachLayer(function(layer) {
+        layer_WilayahPerkebunan_0.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMOBJ'] !== null?String('<div style="color: #323232; font-size: 10pt; font-family: \'Open Sans\', sans-serif;">' + layer.feature.properties['NAMOBJ']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_WilayahPerkebunan_1'});
+            layer.bindTooltip((layer.feature.properties['NAMOBJ'] !== null?String('<div style="color: #323232; font-size: 10pt; font-family: \'Open Sans\', sans-serif;">' + layer.feature.properties['NAMOBJ']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_WilayahPerkebunan_0'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
@@ -371,27 +358,27 @@
               i++;
         });
         var i = 0;
-        layer_BatasKecamatan_3.eachLayer(function(layer) {
+        layer_BatasKecamatan_2.eachLayer(function(layer) {
             var context = {
                 feature: layer.feature,
                 variables: {}
             };
-            layer.bindTooltip((layer.feature.properties['NAMOBJ'] !== null?String('<div style="color: #323232; font-size: 10pt; font-weight: bold; font-family: \'Open Sans\', sans-serif;">' + layer.feature.properties['NAMOBJ']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_BatasKecamatan_3'});
+            layer.bindTooltip((layer.feature.properties['NAMOBJ'] !== null?String('<div style="color: #323232; font-size: 10pt; font-weight: bold; font-family: \'Open Sans\', sans-serif;">' + layer.feature.properties['NAMOBJ']).replace(/\\n/g, '<br>') + '</div>':''), {permanent: true, offset: [-0, -16], className: 'css_BatasKecamatan_2'});
             labels.push(layer);
             totalMarkers += 1;
               layer.added = true;
               addLabel(layer, i);
               i++;
         });
-        resetLabels([layer_WilayahPerkebunan_1,layer_BatasKecamatan_3]);
+        resetLabels([layer_WilayahPerkebunan_0,layer_BatasKecamatan_2]);
         map.on("zoomend", function(){
-            resetLabels([layer_WilayahPerkebunan_1,layer_BatasKecamatan_3]);
+            resetLabels([layer_WilayahPerkebunan_0,layer_BatasKecamatan_2]);
         });
         map.on("layeradd", function(){
-            resetLabels([layer_WilayahPerkebunan_1,layer_BatasKecamatan_3]);
+            resetLabels([layer_WilayahPerkebunan_0,layer_BatasKecamatan_2]);
         });
         map.on("layerremove", function(){
-            resetLabels([layer_WilayahPerkebunan_1,layer_BatasKecamatan_3]);
+            resetLabels([layer_WilayahPerkebunan_0,layer_BatasKecamatan_2]);
         });
         </script>        
         <script src="./custom_code/custom.js"></script>
