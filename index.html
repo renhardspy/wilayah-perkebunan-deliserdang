@@ -164,6 +164,7 @@
             maxNativeZoom: 20
         });
         layer_ESRIStandard_0;
+        map.addLayer(layer_ESRIStandard_0);
         function pop_WilayahPerkebunan_1(feature, layer) {
             var popupContent = '<table>\
                     <tr>\
@@ -295,7 +296,7 @@
             {label: '<img src="legend/BatasKecamatan_3.png" /> Batas Kecamatan', layer: layer_BatasKecamatan_3},
             {label: '<img src="legend/Pemukiman_2.png" /> Pemukiman', layer: layer_Pemukiman_2},
             {label: '<img src="legend/WilayahPerkebunan_1.png" /> Wilayah Perkebunan', layer: layer_WilayahPerkebunan_1},
-            {label: "ESRI Standard", layer: layer_ESRIStandard_0, radioGroup: 'bm' },]
+            {label: "ESRI Standard", layer: layer_ESRIStandard_0},]
         var lay = L.control.layers.tree(null, overlaysTree,{
             //namedToggle: true,
             //selectorBack: false,
